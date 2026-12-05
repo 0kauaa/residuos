@@ -12,7 +12,7 @@
       in
       {
         devShells.default = pkgs.mkShell {
-          buildInputs = [ python ];
+          buildInputs = [ python pkgs.wget pkgs.git pkgs.zip pkgs.unzip ];
           shellHook = ''
             if [ ! -d ".venv" ]; then
               python -m venv .venv
