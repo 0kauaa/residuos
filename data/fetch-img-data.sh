@@ -1,4 +1,8 @@
 #!/bin/bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+export KAGGLE_CONFIG_DIR="$PWD/.kaggle"
 
 echo "procurando pelos dados em imagem..."
 mkdir -p ./images
@@ -18,7 +22,7 @@ cd ..
 rm -rf RecycleNet
 
 echo "baixando dados de CleanedDataset (4/4)..."
-roboflow --api-key rf_fg582t2giCNTQ4m3PPsAseWhGMT2 download roboflow-ngkro/cleaneddataset/5 -f yolov8 -1 ./images/
+roboflow --api-key rf_fg582t2giCNTQ4m3PPsAseWhGMT2 download roboflow-ngkro/cleaneddataset/5 -f yolov8 -l ./images/
 
 echo "feito."
 
