@@ -7,7 +7,7 @@ echo "procurando pelos dados em vídeo..."
 mkdir -p ./videos
 
 echo "baixando dados de ZeroWaste (1/4)..."
-wget -O ./videos/ZeroWaste.zip "https://zenodo.org/records/6412647/files/zerowaste-s-parts.zip?download=1"
+wget -O ./videos/ZeroWaste.zip "https://zenodo.org/records/6412647/files/zerowaste-f-final.zip?download=1"
 
 echo "baixando dados de SortWaste (2/4)..."
 wget -O ./videos/SortWaste.zip https://sortwaste.di.ubi.pt/datasets/dataset.zip
