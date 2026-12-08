@@ -1,0 +1,84 @@
+{
+  "fontes": [
+    {
+      "id": "trashnet",
+      "caminho": "data/images/TrashNet.zip",
+      "leitor": "trashnet",
+      "licenca": "MIT",
+      "ativo": true,
+      "observacao": "classificacao com 6 classes; imagens 512x384"
+    },
+    {
+      "id": "gdv2",
+      "caminho": "data/images/GDv2.zip",
+      "leitor": "gdv2",
+      "licenca": "nao_informada",
+      "ativo": true,
+      "observacao": "classificacao com 10 classes; usa somente a variante original/"
+    },
+    {
+      "id": "recyclenet",
+      "caminho": "data/images/RecycleNet.zip",
+      "leitor": "trashnet",
+      "licenca": "MIT",
+      "ativo": false,
+      "motivo": "duplicata das mesmas 2527 imagens do trashnet"
+    },
+    {
+      "id": "garbage-classification-v2",
+      "caminho": "data/images/garbage-classification-v2.zip",
+      "leitor": "gdv2",
+      "licenca": "nao_informada",
+      "ativo": false,
+      "motivo": "duplicata byte-identica do gdv2"
+    },
+    {
+      "id": "cleaneddataset",
+      "caminho": "data/images/CleanedDataset.zip",
+      "leitor": "nao_suportado",
+      "licenca": "nao_informada",
+      "ativo": false,
+      "motivo": "dataset de equipamento de protecao individual, nao de residuo"
+    },
+    {
+      "id": "warp",
+      "caminho": "data/videos/WaRP.zip",
+      "leitor": "warp",
+      "licenca": "CC0",
+      "ativo": true,
+      "observacao": "unifica Warp-D (deteccao) e Warp-C (classificacao); Warp-S nao incluido nesta etapa"
+    },
+    {
+      "id": "scanyourtrash",
+      "caminho": "data/videos/ScanYourTrash.zip",
+      "leitor": "scanyourtrash",
+      "licenca": "CC BY 4.0",
+      "ativo": true,
+      "observacao": "deteccao com 22 classes de resina, forma e uso food/non-food"
+    },
+    {
+      "id": "sortwaste",
+      "caminho": "data/videos/SortWaste.zip",
+      "leitor": "nao_suportado",
+      "licenca": "CC BY 4.0",
+      "ativo": false,
+      "motivo": "arquivo truncado: 6,7 GB baixados de 12,4 GB e sem eocd"
+    },
+    {
+      "id": "zerowaste",
+      "caminho": "data/videos/ZeroWaste.zip",
+      "leitor": "nao_suportado",
+      "licenca": "CC BY-NC 4.0",
+      "ativo": false,
+      "motivo": "arquivo baixado corresponde ao pacote s-parts, nao ao zerowaste-f-final"
+    },
+    {
+      "id": "rolid-11k",
+      "caminho": "data/videos/RoLID-11K",
+      "leitor": "nao_suportado",
+      "licenca": "nao_informada",
+      "ativo": false,
+      "motivo": "dominio de rua/dashcam e zips aninhados; fora do escopo desta etapa"
+    }
+  ]
+}

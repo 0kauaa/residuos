@@ -1,3 +1,9 @@
 data/images/
 data/videos/
+data/unificado/
+data/_zips/
 projeto/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
