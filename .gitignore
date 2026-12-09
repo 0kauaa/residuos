@@ -2,6 +2,8 @@ data/images/
 data/videos/
 data/unificado/
 data/_zips/
+dataset_unificado/
+.ipynb_checkpoints/
 projeto/
 __pycache__/
 *.pyc
