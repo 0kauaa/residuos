@@ -1,8 +1,4 @@
-data/images/
-data/videos/
-data/unificado/
-data/_zips/
-dataset_unificado/
+data/
 .ipynb_checkpoints/
 projeto/
 __pycache__/
