@@ -6,6 +6,8 @@ ROOT_DIR="$(cd -- "$SCRIPT_DIR/.." && pwd -P)"
 DATA_DIR="$ROOT_DIR/data"
 VID_DIR="$DATA_DIR/videos"
 
+export KAGGLE_CONFIG_DIR="$DATA_DIR/.kaggle"
+
 download() {
     local url="$1"
     local file="$2"
@@ -36,16 +38,17 @@ download() {
 echo "procurando pelos dados em vídeo..."
 mkdir -p "$VID_DIR"
 
-echo "baixando dados de ZeroWaste (1/4)..."
-download "https://zenodo.org/records/6412647/files/zerowaste-f-final.zip?download=1" "$VID_DIR/ZeroWaste.zip" 7518242799 0
+echo "baixando dados de WaRP..."
+kaggle datasets download -d parohod/warp-waste-recycling-plant-dataset -p "$VID_DIR" -o
+if [ -f "$VID_DIR/warp-waste-recycling-plant-dataset.zip" ]; then
+    mv -f "$VID_DIR/warp-waste-recycling-plant-dataset.zip" "$VID_DIR/WaRP.zip"
+fi
+if [ ! -f "$VID_DIR/WaRP.zip" ]; then
+    echo "erro: WaRP.zip não foi encontrado após o download" >&2
+    exit 1
+fi
 
-echo "baixando dados de SortWaste (2/4)..."
-download "https://sortwaste.di.ubi.pt/datasets/dataset.zip" "$VID_DIR/SortWaste.zip" 12424077429 1
-
-echo "baixando dados de ScanYourTrash (3/4)..."
+echo "baixando dados de ScanYourTrash..."
 download "https://zenodo.org/records/18768641/files/part_scanyourtrash_mobile-video.v4-part_scanyourtrash_mobile-video_v1.yolov11.zip?download=1" "$VID_DIR/ScanYourTrash.zip" 28176921 1
-
-echo "baixando dados de RoLID-11K (4/4)..."
-gdown --folder https://drive.google.com/drive/folders/1aPPW76js_JKdx_9SF0tioxjs17sLbOn- -O "$VID_DIR/RoLID-11K"
 
 echo "feito."
