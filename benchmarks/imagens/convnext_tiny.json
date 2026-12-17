@@ -1,0 +1,373 @@
+{
+  "linha": {
+    "tarefa": "classificacao",
+    "modelo": "convnext_tiny",
+    "versao": "v2",
+    "arquitetura": "convnext_tiny",
+    "biblioteca": "torchvision 0.26.0+cu130; torch 2.11.0+cu130",
+    "dataset": "imagens",
+    "n_classes": 8,
+    "n_treino": 8792,
+    "n_valid": 1885,
+    "n_teste": 1885,
+    "img_size": 224,
+    "epochs": 35,
+    "epochs_executadas": 18,
+    "batch_size": 48,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "scheduler": "OneCycleLR",
+    "patience": 12,
+    "melhor_epoca": 6,
+    "melhor_val_macro_f1": 0.934798373046144,
+    "test_loss": 0.5957458525896072,
+    "test_accuracy": 0.9506631299734748,
+    "test_macro_f1": 0.9326738332743127,
+    "test_balanced_accuracy": 0.933103483647227,
+    "parametros_milhoes": 27.82628,
+    "tempo_treino_s": 1342.678864955902,
+    "tempo_inferencia_ms": 4.2518519596332585,
+    "gpu": "Tesla T4",
+    "data": "2026-12-16T09:58:09",
+    "status": "concluido",
+    "observacoes": "early_stopping"
+  },
+  "classes": [
+    "bateria_eletronico",
+    "metal",
+    "organico",
+    "papel_papelao",
+    "plastico",
+    "rejeito",
+    "textil",
+    "vidro"
+  ],
+  "historico": [
+    {
+      "epoca": 1,
+      "train_loss": 1.4582145965617637,
+      "train_accuracy": 0.6317106460418562,
+      "val_loss": 0.9417950436472893,
+      "val_accuracy": 0.8583554376657825,
+      "val_macro_f1": 0.8244485321149915,
+      "val_balanced_accuracy": 0.8614553861088659,
+      "lr": 1.840409423069163e-05
+    },
+    {
+      "epoca": 2,
+      "train_loss": 0.7437879980906196,
+      "train_accuracy": 0.9075295723384895,
+      "val_loss": 0.6593406930565834,
+      "val_accuracy": 0.9257294429708223,
+      "val_macro_f1": 0.904764752948593,
+      "val_balanced_accuracy": 0.9215807481164544,
+      "lr": 3.704675993782794e-05
+    },
+    {
+      "epoca": 3,
+      "train_loss": 0.5920481435630632,
+      "train_accuracy": 0.9613284804367607,
+      "val_loss": 0.6096485204994678,
+      "val_accuracy": 0.943236074270557,
+      "val_macro_f1": 0.924974154636643,
+      "val_balanced_accuracy": 0.928741919254513,
+      "lr": 6.626981117835632e-05
+    },
+    {
+      "epoca": 4,
+      "train_loss": 0.5364602530456107,
+      "train_accuracy": 0.9787306642402184,
+      "val_loss": 0.6018797218799591,
+      "val_accuracy": 0.9474801061007958,
+      "val_macro_f1": 0.9325539776860012,
+      "val_balanced_accuracy": 0.9390658219504967,
+      "lr": 0.00010347398164876748
+    },
+    {
+      "epoca": 5,
+      "train_loss": 0.5233636824009211,
+      "train_accuracy": 0.9796405823475887,
+      "val_loss": 0.5983658693730831,
+      "val_accuracy": 0.9506631299734748,
+      "val_macro_f1": 0.9325246868437149,
+      "val_balanced_accuracy": 0.9464592332798922,
+      "lr": 0.00014535011838423878
+    },
+    {
+      "epoca": 6,
+      "train_loss": 0.5267890413170275,
+      "train_accuracy": 0.9766833484986351,
+      "val_loss": 0.6092951744794846,
+      "val_accuracy": 0.946949602122016,
+      "val_macro_f1": 0.934798373046144,
+      "val_balanced_accuracy": 0.9378288814396268,
+      "lr": 0.00018817351686155792
+    },
+    {
+      "epoca": 7,
+      "train_loss": 0.5344261271150216,
+      "train_accuracy": 0.9738398544131028,
+      "val_loss": 0.6312978096306324,
+      "val_accuracy": 0.9395225464190982,
+      "val_macro_f1": 0.9256572211311775,
+      "val_balanced_accuracy": 0.9295593074543763,
+      "lr": 0.00022813521764840258
+    },
+    {
+      "epoca": 8,
+      "train_loss": 0.549479957346035,
+      "train_accuracy": 0.967697907188353,
+      "val_loss": 0.6534148946404457,
+      "val_accuracy": 0.926790450928382,
+      "val_macro_f1": 0.9095483860679198,
+      "val_balanced_accuracy": 0.9034435464361625,
+      "lr": 0.000261680797168972
+    },
+    {
+      "epoca": 9,
+      "train_loss": 0.5538600788492224,
+      "train_accuracy": 0.9651956323930846,
+      "val_loss": 0.6996804855763912,
+      "val_accuracy": 0.9071618037135278,
+      "val_macro_f1": 0.887530553458304,
+      "val_balanced_accuracy": 0.8962575417641887,
+      "lr": 0.00028582651858614265
+    },
+    {
+      "epoca": 10,
+      "train_loss": 0.557207781497551,
+      "train_accuracy": 0.9622383985441311,
+      "val_loss": 0.6850460156798363,
+      "val_accuracy": 0.9156498673740053,
+      "val_macro_f1": 0.8918523829063387,
+      "val_balanced_accuracy": 0.9100352239779156,
+      "lr": 0.0002984247225218093
+    },
+    {
+      "epoca": 11,
+      "train_loss": 0.547284472733736,
+      "train_accuracy": 0.9680391264786169,
+      "val_loss": 0.7122156150639057,
+      "val_accuracy": 0.9007957559681697,
+      "val_macro_f1": 0.876272279317506,
+      "val_balanced_accuracy": 0.9011161950812455,
+      "lr": 0.00029968507631210524
+    },
+    {
+      "epoca": 12,
+      "train_loss": 0.5387865343819493,
+      "train_accuracy": 0.9700864422202001,
+      "val_loss": 0.6236436314880848,
+      "val_accuracy": 0.9389920424403183,
+      "val_macro_f1": 0.9263970278519942,
+      "val_balanced_accuracy": 0.9255827484297432,
+      "lr": 0.00029721386638185444
+    },
+    {
+      "epoca": 13,
+      "train_loss": 0.5279530806709891,
+      "train_accuracy": 0.9764558689717925,
+      "val_loss": 0.6578122772276401,
+      "val_accuracy": 0.9310344827586207,
+      "val_macro_f1": 0.916014470614267,
+      "val_balanced_accuracy": 0.916249260686273,
+      "lr": 0.00029232541868754407
+    },
+    {
+      "epoca": 14,
+      "train_loss": 0.5279322480377944,
+      "train_accuracy": 0.9760009099181074,
+      "val_loss": 0.690446924418211,
+      "val_accuracy": 0.9145888594164456,
+      "val_macro_f1": 0.8986931969655612,
+      "val_balanced_accuracy": 0.8950789518203011,
+      "lr": 0.0002851000014051662
+    },
+    {
+      "epoca": 15,
+      "train_loss": 0.5182700690044009,
+      "train_accuracy": 0.9787306642402184,
+      "val_loss": 0.6739218659698963,
+      "val_accuracy": 0.9204244031830239,
+      "val_macro_f1": 0.9004074141897068,
+      "val_balanced_accuracy": 0.9108859846258173,
+      "lr": 0.00027565625568674006
+    },
+    {
+      "epoca": 16,
+      "train_loss": 0.5179810391172118,
+      "train_accuracy": 0.9800955414012739,
+      "val_loss": 0.6803173646330833,
+      "val_accuracy": 0.9214854111405836,
+      "val_macro_f1": 0.8993507512108719,
+      "val_balanced_accuracy": 0.9105965479868302,
+      "lr": 0.00026414924757587574
+    },
+    {
+      "epoca": 17,
+      "train_loss": 0.5018316756771959,
+      "train_accuracy": 0.9857825295723385,
+      "val_loss": 0.6703833006322384,
+      "val_accuracy": 0.9273209549071618,
+      "val_macro_f1": 0.9116645122830822,
+      "val_balanced_accuracy": 0.9093691095410583,
+      "lr": 0.00025076792182762524
+    },
+    {
+      "epoca": 18,
+      "train_loss": 0.49531449604293576,
+      "train_accuracy": 0.9870336669699727,
+      "val_loss": 0.6489214703440667,
+      "val_accuracy": 0.9352785145888595,
+      "val_macro_f1": 0.9160255961971285,
+      "val_balanced_accuracy": 0.9234888998873687,
+      "lr": 0.00023573199944082812
+    }
+  ],
+  "relatorio": {
+    "bateria_eletronico": {
+      "precision": 0.9568965517241379,
+      "recall": 0.9823008849557522,
+      "f1-score": 0.9694323144104804,
+      "support": 113.0
+    },
+    "metal": {
+      "precision": 0.869281045751634,
+      "recall": 0.9432624113475178,
+      "f1-score": 0.9047619047619048,
+      "support": 141.0
+    },
+    "organico": {
+      "precision": 0.9292035398230089,
+      "recall": 1.0,
+      "f1-score": 0.963302752293578,
+      "support": 105.0
+    },
+    "papel_papelao": {
+      "precision": 0.9465116279069767,
+      "recall": 0.9713603818615751,
+      "f1-score": 0.9587750294464076,
+      "support": 419.0
+    },
+    "plastico": {
+      "precision": 0.9771689497716894,
+      "recall": 0.8770491803278688,
+      "f1-score": 0.9244060475161987,
+      "support": 244.0
+    },
+    "rejeito": {
+      "precision": 0.8840579710144928,
+      "recall": 0.7530864197530864,
+      "f1-score": 0.8133333333333334,
+      "support": 81.0
+    },
+    "textil": {
+      "precision": 1.0,
+      "recall": 0.9840319361277445,
+      "f1-score": 0.9919517102615694,
+      "support": 501.0
+    },
+    "vidro": {
+      "precision": 0.9178082191780822,
+      "recall": 0.9537366548042705,
+      "f1-score": 0.9354275741710296,
+      "support": 281.0
+    },
+    "accuracy": 0.9506631299734748,
+    "macro avg": {
+      "precision": 0.9351159881462527,
+      "recall": 0.933103483647227,
+      "f1-score": 0.9326738332743127,
+      "support": 1885.0
+    },
+    "weighted avg": {
+      "precision": 0.9516152310640608,
+      "recall": 0.9506631299734748,
+      "f1-score": 0.9502646351224092,
+      "support": 1885.0
+    }
+  },
+  "matriz_confusao": [
+    [
+      111,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      133,
+      1,
+      2,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      105,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      1,
+      407,
+      2,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      5,
+      214,
+      1,
+      0,
+      15
+    ],
+    [
+      0,
+      4,
+      1,
+      14,
+      0,
+      61,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      493,
+      4
+    ],
+    [
+      0,
+      5,
+      4,
+      1,
+      2,
+      1,
+      0,
+      268
+    ]
+  ]
+}

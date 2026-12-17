@@ -1,0 +1,135 @@
+{
+  "mapeamentos": {
+    "gdv2": {
+      "battery": {
+        "familia": "bateria_eletronico",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "biological": {
+        "familia": "organico",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "cardboard": {
+        "familia": "papel_papelao",
+        "forma": "caixa",
+        "resina": "nao_informado"
+      },
+      "clothes": {
+        "familia": "textil",
+        "forma": "vestuario",
+        "resina": "nao_informado"
+      },
+      "glass": {
+        "familia": "vidro",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "metal": {
+        "familia": "metal",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "paper": {
+        "familia": "papel_papelao",
+        "forma": "folha",
+        "resina": "nao_informado"
+      },
+      "plastic": {
+        "familia": "plastico",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "shoes": {
+        "familia": "textil",
+        "forma": "calcado",
+        "resina": "nao_informado"
+      },
+      "trash": {
+        "familia": "rejeito",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      }
+    },
+    "trashnet": {
+      "cardboard": {
+        "familia": "papel_papelao",
+        "forma": "caixa",
+        "resina": "nao_informado"
+      },
+      "glass": {
+        "familia": "vidro",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "metal": {
+        "familia": "metal",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "paper": {
+        "familia": "papel_papelao",
+        "forma": "folha",
+        "resina": "nao_informado"
+      },
+      "plastic": {
+        "familia": "plastico",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      },
+      "trash": {
+        "familia": "rejeito",
+        "forma": "nao_informado",
+        "resina": "nao_informado"
+      }
+    }
+  },
+  "niveis": {
+    "familia": [
+      "plastico",
+      "vidro",
+      "metal",
+      "papel_papelao",
+      "organico",
+      "textil",
+      "bateria_eletronico",
+      "rejeito",
+      "nao_informado"
+    ],
+    "forma": [
+      "garrafa",
+      "lata",
+      "pote",
+      "copo",
+      "tampa",
+      "bandeja",
+      "prato",
+      "filme",
+      "rede",
+      "embalagem",
+      "caixa",
+      "caixa_cartonada",
+      "frasco",
+      "galao",
+      "folha",
+      "vestuario",
+      "calcado",
+      "outro",
+      "nao_informado"
+    ],
+    "resina": [
+      "PET",
+      "HDPE",
+      "PVC",
+      "LDPE",
+      "PP",
+      "PS",
+      "PP_PS",
+      "PE_PP",
+      "misto",
+      "nao_informado"
+    ]
+  },
+  "versao": "1"
+}

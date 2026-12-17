@@ -1,0 +1,24 @@
+{
+  "arquivos": 12564,
+  "por_familia": {
+    "bateria_eletronico": 756,
+    "metal": 940,
+    "organico": 699,
+    "papel_papelao": 2788,
+    "plastico": 1626,
+    "rejeito": 539,
+    "textil": 3341,
+    "vidro": 1873
+  },
+  "por_fonte": {
+    "gdv2": 10041,
+    "trashnet": 2521
+  },
+  "por_split": {
+    "test": 1885,
+    "train": 8792,
+    "valid": 1885
+  },
+  "tamanho": "0.499 GB",
+  "total": 12562
+}
